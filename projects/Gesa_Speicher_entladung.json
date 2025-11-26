@@ -1,0 +1,546 @@
+{
+  "start_id": "2782b030f89d42118afc2b95de55858e",
+  "items": [
+    {
+      "type": "valve",
+      "id": "3b389478ea924b429d064fe07c56fac6",
+      "pos": [
+        863.8,
+        227.55
+      ],
+      "rot": 90.0,
+      "params": {
+        "diameter": 0.0172,
+        "K": 2.0,
+        "dn": 10,
+        "d1_mm": 17.2,
+        "s_mm": 3.0,
+        "insul_mm": 0.0,
+        "left_y_frac": 0.75,
+        "right_y_frac": 0.75,
+        "loss_mode": "K",
+        "opening_deg": 0.0,
+        "is_open": true
+      }
+    },
+    {
+      "type": "valve",
+      "id": "85a11949afe3497db8ad66c053a3f5df",
+      "pos": [
+        863.8,
+        -137.45
+      ],
+      "rot": 90.0,
+      "params": {
+        "diameter": 0.0172,
+        "K": 2.0,
+        "dn": 10,
+        "d1_mm": 17.2,
+        "s_mm": 3.0,
+        "insul_mm": 0.0,
+        "left_y_frac": 0.75,
+        "right_y_frac": 0.75,
+        "loss_mode": "K",
+        "opening_deg": 0.0,
+        "is_open": false
+      }
+    },
+    {
+      "type": "valve",
+      "id": "6676f9c8f36b4c218a60b352b96cd2d3",
+      "pos": [
+        462.0,
+        -148.7
+      ],
+      "rot": 90.0,
+      "params": {
+        "diameter": 0.0172,
+        "K": 2.0,
+        "dn": 10,
+        "d1_mm": 17.2,
+        "s_mm": 3.0,
+        "insul_mm": 0.0,
+        "left_y_frac": 0.75,
+        "right_y_frac": 0.75,
+        "loss_mode": "K",
+        "opening_deg": 0.0,
+        "is_open": true
+      }
+    },
+    {
+      "type": "valve",
+      "id": "40ce7a0a12af47539e8ddf4996f01c91",
+      "pos": [
+        464.5,
+        -241.75
+      ],
+      "rot": 0.0,
+      "params": {
+        "diameter": 0.0172,
+        "K": 2.0,
+        "dn": 10,
+        "d1_mm": 17.2,
+        "s_mm": 3.0,
+        "insul_mm": 0.0,
+        "left_y_frac": 0.75,
+        "right_y_frac": 0.75,
+        "loss_mode": "K",
+        "opening_deg": 0.0,
+        "is_open": true
+      }
+    },
+    {
+      "type": "valve",
+      "id": "8949e4247b934556b314152027c5756a",
+      "pos": [
+        369.5,
+        -241.75
+      ],
+      "rot": 0.0,
+      "params": {
+        "diameter": 0.0172,
+        "K": 2.0,
+        "dn": 10,
+        "d1_mm": 17.2,
+        "s_mm": 3.0,
+        "insul_mm": 0.0,
+        "left_y_frac": 0.75,
+        "right_y_frac": 0.75,
+        "loss_mode": "K",
+        "opening_deg": 0.0,
+        "is_open": false
+      }
+    },
+    {
+      "type": "tee",
+      "id": "fdb0a716050649ccb088e1e9f065e80b",
+      "pos": [
+        813.25,
+        45.05000000000001
+      ],
+      "rot": 270.0,
+      "params": {
+        "d_main": 0.4004,
+        "d_branch": 0.4004,
+        "mode": "branch",
+        "K_through": 0.6,
+        "K_branch": 1.8,
+        "dn": 400,
+        "d1_mm": 406.4,
+        "s_mm": 3.0,
+        "insul_mm": 0.0,
+        "main_y_frac": 0.185,
+        "branch_x_frac": 0.0,
+        "preferred_out_port": 2
+      }
+    },
+    {
+      "type": "tee",
+      "id": "cd49b54055f64a138ff7807390cb12b1",
+      "pos": [
+        417.0,
+        -191.2
+      ],
+      "rot": 180.0,
+      "params": {
+        "d_main": 0.4004,
+        "d_branch": 0.4004,
+        "mode": "branch",
+        "K_through": 0.6,
+        "K_branch": 1.8,
+        "dn": 400,
+        "d1_mm": 406.4,
+        "s_mm": 3.0,
+        "insul_mm": 0.0,
+        "main_y_frac": 0.185,
+        "branch_x_frac": 0.0,
+        "preferred_out_port": 0
+      }
+    },
+    {
+      "type": "heater",
+      "id": "604bc1efdaff4a4284258eeaf77d653b",
+      "pos": [
+        -214.0,
+        14.25
+      ],
+      "rot": 0.0,
+      "params": {
+        "diameter": 0.1071,
+        "dp_mode": "fixed",
+        "dp_fixed_Pa": 100.0,
+        "K": 2.0,
+        "T_out_K": 293.15,
+        "left_y_frac": 0.22,
+        "right_y_frac": 0.22
+      }
+    },
+    {
+      "type": "pipe",
+      "id": "86617bb75c964d9d9493d7b2d8254de2",
+      "pos": [
+        818.8,
+        147.55
+      ],
+      "rot": 90.0,
+      "params": {
+        "length": 0.5,
+        "diameter": 0.4004,
+        "roughness": 0.0001,
+        "dn": 400,
+        "d1_mm": 406.4,
+        "s_mm": 3.0,
+        "insul_mm": 0.0
+      }
+    },
+    {
+      "type": "pipe",
+      "id": "50dba4635e184530881eac851457e894",
+      "pos": [
+        818.8,
+        -57.44999999999999
+      ],
+      "rot": 90.0,
+      "params": {
+        "length": 0.5,
+        "diameter": 0.4004,
+        "roughness": 0.0001,
+        "dn": 400,
+        "d1_mm": 406.4,
+        "s_mm": 3.0,
+        "insul_mm": 0.0
+      }
+    },
+    {
+      "type": "elbow",
+      "id": "b9b6034ff3a24b629d2ffb93906fe87e",
+      "pos": [
+        426.25,
+        35.80000000000001
+      ],
+      "rot": 90.0,
+      "params": {
+        "diameter": 0.4004,
+        "loss_method": "Leq",
+        "K": 0.0,
+        "roughness": 0.0001,
+        "radius": 0.194,
+        "theta_deg": 90.0,
+        "dn": 400,
+        "d1_mm": 406.4,
+        "s_mm": 3.0,
+        "insul_mm": 0.0,
+        "port_top_x_frac": 0.25,
+        "port_left_y_frac": 0.25
+      }
+    },
+    {
+      "type": "pipe",
+      "id": "dd8dd1e5c68546b8b709e9be38387db3",
+      "pos": [
+        417.0,
+        -68.69999999999999
+      ],
+      "rot": 90.0,
+      "params": {
+        "length": 0.5,
+        "diameter": 0.4004,
+        "roughness": 0.0001,
+        "dn": 400,
+        "d1_mm": 406.4,
+        "s_mm": 3.0,
+        "insul_mm": 0.0
+      }
+    },
+    {
+      "type": "pipe",
+      "id": "526bad8569d44384b43b74f7070523f0",
+      "pos": [
+        544.5,
+        -196.75
+      ],
+      "rot": 0.0,
+      "params": {
+        "length": 0.5,
+        "diameter": 0.4004,
+        "roughness": 0.0001,
+        "dn": 400,
+        "d1_mm": 406.4,
+        "s_mm": 3.0,
+        "insul_mm": 0.0
+      }
+    },
+    {
+      "type": "pipe",
+      "id": "9b9d2460b6f24f0d83406f0998d5b318",
+      "pos": [
+        289.5,
+        -196.75
+      ],
+      "rot": 0.0,
+      "params": {
+        "length": 0.5,
+        "diameter": 0.4004,
+        "roughness": 0.0001,
+        "dn": 400,
+        "d1_mm": 406.4,
+        "s_mm": 3.0,
+        "insul_mm": 0.0
+      }
+    },
+    {
+      "type": "elbow",
+      "id": "87a27e87f055433d832d94dd3777f97f",
+      "pos": [
+        185.0,
+        -187.5
+      ],
+      "rot": 180.0,
+      "params": {
+        "diameter": 0.4004,
+        "loss_method": "Leq",
+        "K": 0.0,
+        "roughness": 0.0001,
+        "radius": 0.204,
+        "theta_deg": 90.0,
+        "dn": 400,
+        "d1_mm": 406.4,
+        "s_mm": 3.0,
+        "insul_mm": 0.0,
+        "port_top_x_frac": 0.25,
+        "port_left_y_frac": 0.25
+      }
+    },
+    {
+      "type": "pipe",
+      "id": "52c718f3c9bd4fe29f421d53a132e39a",
+      "pos": [
+        175.75,
+        -83.0
+      ],
+      "rot": 90.0,
+      "params": {
+        "length": 0.5,
+        "diameter": 0.4004,
+        "roughness": 0.0001,
+        "dn": 400,
+        "d1_mm": 406.4,
+        "s_mm": 3.0,
+        "insul_mm": 0.0
+      }
+    },
+    {
+      "type": "elbow",
+      "id": "777eb73c97e742f7b5fbe22ca7db27b8",
+      "pos": [
+        166.5,
+        21.5
+      ],
+      "rot": 0.0,
+      "params": {
+        "diameter": 0.4004,
+        "loss_method": "Leq",
+        "K": 0.0,
+        "roughness": 0.0001,
+        "radius": 0.204,
+        "theta_deg": 90.0,
+        "dn": 400,
+        "d1_mm": 406.4,
+        "s_mm": 3.0,
+        "insul_mm": 0.0,
+        "port_top_x_frac": 0.25,
+        "port_left_y_frac": 0.25
+      }
+    },
+    {
+      "type": "pipe",
+      "id": "3a24dea71bca492aa0eb3c711f38f6a8",
+      "pos": [
+        62.000000000000014,
+        30.75
+      ],
+      "rot": 0.0,
+      "params": {
+        "length": 0.5,
+        "diameter": 0.4004,
+        "roughness": 0.0001,
+        "dn": 400,
+        "d1_mm": 406.4,
+        "s_mm": 3.0,
+        "insul_mm": 0.0
+      }
+    },
+    {
+      "type": "start",
+      "id": "2782b030f89d42118afc2b95de55858e",
+      "pos": [
+        818.8,
+        260.05
+      ],
+      "rot": 0.0,
+      "properties": {
+        "pressure": 101325.0,
+        "temperature": 293.15,
+        "rho": 1.20412,
+        "mass_flow": 0.03344777777777778
+      }
+    },
+    {
+      "type": "reducer",
+      "id": "593a72a572084d4e8a2aa27200315172",
+      "pos": [
+        -24.999999999999986,
+        30.75
+      ],
+      "rot": 0.0,
+      "params": {
+        "d_in": 0.12,
+        "d_out": 0.08,
+        "K": 0.5,
+        "mode": null,
+        "half_angle_deg": null
+      }
+    },
+    {
+      "type": "storage",
+      "id": "63e4b1d9e5564d6eab997759a86be07e",
+      "pos": [
+        623.25,
+        49.85000000000001
+      ],
+      "rot": 0.0,
+      "params": {
+        "diameter": 0.014,
+        "dp_mode": "fixed",
+        "dp_fixed_Pa": 50.0,
+        "K": 1.0,
+        "T_out_K": 1273.15,
+        "left_y_frac": -0.03,
+        "right_y_frac": -0.03
+      }
+    }
+  ],
+  "connections": [
+    [
+      "52c718f3c9bd4fe29f421d53a132e39a",
+      0,
+      "87a27e87f055433d832d94dd3777f97f",
+      1
+    ],
+    [
+      "777eb73c97e742f7b5fbe22ca7db27b8",
+      1,
+      "52c718f3c9bd4fe29f421d53a132e39a",
+      1
+    ],
+    [
+      "3a24dea71bca492aa0eb3c711f38f6a8",
+      1,
+      "777eb73c97e742f7b5fbe22ca7db27b8",
+      0
+    ],
+    [
+      "9b9d2460b6f24f0d83406f0998d5b318",
+      0,
+      "87a27e87f055433d832d94dd3777f97f",
+      0
+    ],
+    [
+      "9b9d2460b6f24f0d83406f0998d5b318",
+      1,
+      "8949e4247b934556b314152027c5756a",
+      0
+    ],
+    [
+      "63e4b1d9e5564d6eab997759a86be07e",
+      0,
+      "b9b6034ff3a24b629d2ffb93906fe87e",
+      1
+    ],
+    [
+      "dd8dd1e5c68546b8b709e9be38387db3",
+      1,
+      "b9b6034ff3a24b629d2ffb93906fe87e",
+      0
+    ],
+    [
+      "fdb0a716050649ccb088e1e9f065e80b",
+      0,
+      "86617bb75c964d9d9493d7b2d8254de2",
+      0
+    ],
+    [
+      "fdb0a716050649ccb088e1e9f065e80b",
+      2,
+      "63e4b1d9e5564d6eab997759a86be07e",
+      1
+    ],
+    [
+      "50dba4635e184530881eac851457e894",
+      1,
+      "fdb0a716050649ccb088e1e9f065e80b",
+      1
+    ],
+    [
+      "3b389478ea924b429d064fe07c56fac6",
+      0,
+      "86617bb75c964d9d9493d7b2d8254de2",
+      1
+    ],
+    [
+      "6676f9c8f36b4c218a60b352b96cd2d3",
+      1,
+      "dd8dd1e5c68546b8b709e9be38387db3",
+      0
+    ],
+    [
+      "40ce7a0a12af47539e8ddf4996f01c91",
+      1,
+      "526bad8569d44384b43b74f7070523f0",
+      0
+    ],
+    [
+      "cd49b54055f64a138ff7807390cb12b1",
+      0,
+      "40ce7a0a12af47539e8ddf4996f01c91",
+      0
+    ],
+    [
+      "cd49b54055f64a138ff7807390cb12b1",
+      1,
+      "8949e4247b934556b314152027c5756a",
+      1
+    ],
+    [
+      "cd49b54055f64a138ff7807390cb12b1",
+      2,
+      "6676f9c8f36b4c218a60b352b96cd2d3",
+      0
+    ],
+    [
+      "85a11949afe3497db8ad66c053a3f5df",
+      1,
+      "50dba4635e184530881eac851457e894",
+      0
+    ],
+    [
+      "2782b030f89d42118afc2b95de55858e",
+      2,
+      "3b389478ea924b429d064fe07c56fac6",
+      1
+    ],
+    [
+      "593a72a572084d4e8a2aa27200315172",
+      1,
+      "3a24dea71bca492aa0eb3c711f38f6a8",
+      0
+    ],
+    [
+      "604bc1efdaff4a4284258eeaf77d653b",
+      1,
+      "593a72a572084d4e8a2aa27200315172",
+      0
+    ]
+  ],
+  "name": "Gesa Speicher entladung"
+}
